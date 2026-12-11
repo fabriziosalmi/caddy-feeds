@@ -10,8 +10,6 @@ authors:
 repository-code: "https://github.com/fabriziosalmi/caddy-feeds"
 url: "https://github.com/fabriziosalmi/caddy-feeds"
 license: "MIT"
-version: "latest"
-date-released: "2025-02-03"
 keywords:
   - "blacklists"
   - "caddy"
